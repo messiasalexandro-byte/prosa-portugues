@@ -37,3 +37,33 @@ Conversas com o Claude Code (Claude Opus 5.5) que criaram e evoluíram este apli
 - **APK Android 1.0.0** gerado pelo serviço do PWABuilder (pacote `io.github.messiasalexandro_byte.prosa`, Android 7 ou superior), publicado na release v1.0.0: https://github.com/messiasalexandro-byte/prosa-portugues/releases/latest/download/Prosa.apk
 - Arquivos de assinatura guardados **fora do repositório**, na pasta `Prosa - APK Android` da Área de Trabalho: `Prosa.apk`, `Prosa.aab` (para a Play Store), `signing.keystore` e `signing-key-info.txt` (senhas). Sem eles não dá para publicar atualizações que instalem por cima.
 - O Prosa foi acrescentado ao `.well-known/assetlinks.json` do site raiz `messiasalexandro-byte.github.io` (junto com o Fluxo), para o app abrir em tela cheia, sem barra de endereço. Verificação confirmada pela API do Google.
+
+## 2. Prosa 2.0 — "algo mais robusto, mais visual e moderno" — 04/12/2026
+
+**Pedido:** "Quero algo mais robusto e mais visual e funcionabilidade modernas. Um aplicativo de ponta."
+
+### Decisões (respondidas pelo usuário)
+
+- **Tecnologia:** reescrita em React + Vite + TypeScript (Tailwind CSS v4, Motion para animações, Zustand para o estado, vite-plugin-pwa).
+- **IA:** sim, com a chave da própria pessoa (API da Anthropic). A chave fica só no aparelho, nunca vai para o backup nem para o repositório; cada um paga o próprio uso. Sem chave, todo o resto funciona offline.
+- **Conta:** não — progresso só no aparelho, com backup por arquivo.
+- **Visual:** moderno minimalista, estilo app de banco digital (cartões, indicadores, gráficos, modo escuro caprichado).
+- O trabalho é feito no branch `v2` para não derrubar o site publicado; a troca acontece na etapa 6.
+
+### Etapa 1 — base e design system (commit e7d99d3)
+Projeto Vite/React/TS, tokens de cor claro/escuro, componentes base (cartão, botão, selo, barra, anel, segmentado, chave, folha inferior, estado vazio) e workflow do GitHub Actions para publicar no Pages.
+
+### Etapa 2 — conteúdo e regras (commit 733224c)
+- 16 módulos tipados (2 novos: **Coesão e conectivos** e **Figuras de linguagem**) e novos tipos de exercício: verdadeiro/falso, encontre o erro e ordene a frase.
+- Regras do app com testes: revisão espaçada (SM-2 simplificado), XP/nível/ofensiva, maestria, 16 conquistas e **migração automática do progresso do 1.0**.
+- 270 testes automáticos (conteúdo sem respostas ambíguas, ids únicos, explicação em todo exercício etc.).
+
+### Etapas 3, 4 e 5 — telas, treino e IA
+- **Início:** saudação, anel da meta diária, próxima ação recomendada, 3 indicadores com variação contra a semana anterior, mapa de calor de 12 semanas, domínio por tema e dúvida do dia.
+- **Lições:** trilha por nível com filtro, maestria, estrelas e tempo estimado; lição com cartões deslizáveis, leitura em voz alta e "Pergunte à IA sobre isto".
+- **Motor de exercícios** com 6 tipos, atalhos de teclado (1–9 e Enter), teclado de acentos, sequência de acertos, questão errada volta no fim, confete, conquistas e "Explique melhor" com IA.
+- **Treinar:** revisão espaçada, misturado adaptativo (prioriza temas fracos), simulado com relatório por tema, ditado e desafio relâmpago de 60 s com recordes.
+- **Dúvidas** com busca sem acento e **busca rápida (Ctrl K ou /)** que acha módulos, tópicos de teoria, dúvidas e telas.
+- **Perfil:** nível, XP de 30 dias, precisão por tipo, conquistas, ajustes (nome, tema, meta, sons, vibração, voz), lembrete diário no calendário (.ics), instalar app, backup/restauração (aceita backups do 1.0) e zerar.
+- **Assistente (IA):** cadastro e teste da chave, escolha do modelo (Opus 5.5 / Sonnet 5.5 / Haiku 5.5); **corretor de texto** com erros marcados no texto, regra, explicação, "aceitar" e cópia do texto revisado; **tutor** em chat com respostas em tempo real; **gerador de exercícios** que cria uma sessão inédita e coloca os erros na revisão.
+- Verificação: tipos sem erros, 270 testes passando e build de produção ok.

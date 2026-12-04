@@ -48,7 +48,7 @@ export const useProgresso = create<EstadoProgresso & Acoes>()(
       comecar: (nome, meta) => set({ nome, meta, boasVindas: true }),
       setNome: (nome) => set({ nome }),
       setMeta: (meta) => set({ meta }),
-      marcarTeoria: (id) => set((s) => ({ modulos: { ...s.modulos, [id]: { melhor: 0, vezes: 0, ...s.modulos[id], teoria: true } } })),
+      marcarTeoria: (id) => set((s) => ({ modulos: { ...s.modulos, [id]: { ...{ melhor: 0, vezes: 0 }, ...s.modulos[id], teoria: true } } })),
 
       responder: (ex, certo, contaNaRevisao = true) => set((s) => {
         const h = hoje();
