@@ -1,0 +1,23 @@
+{
+  "name": "Prosa · Aprenda Português",
+  "short_name": "Prosa",
+  "description": "Aprenda português com lições curtas, exercícios, ditado e revisão inteligente dos seus erros.",
+  "lang": "pt-BR",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF7F1",
+  "theme_color": "#2743C9",
+  "categories": ["education", "books"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Revisar meus erros", "short_name": "Revisar", "url": "./index.html#/revisao", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Desafio relâmpago", "short_name": "Relâmpago", "url": "./index.html#/relampago", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

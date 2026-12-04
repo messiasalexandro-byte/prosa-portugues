@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.keystore
+*.jks
+*.apk
+*.aab
+signing-key-info.txt
+testes-visuais/
