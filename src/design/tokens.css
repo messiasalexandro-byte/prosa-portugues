@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Tokens semânticos do Prosa 2.0 — "moderno minimalista". */
+:root {
+  --bg: #F6F7F9;
+  --surface: #FFFFFF;
+  --surface-2: #F0F2F5;
+  --border: #E4E7EC;
+  --text: #0F172A;
+  --text-2: #475467;
+  --text-3: #667085;
+  --primary: #2743C9;
+  --primary-hover: #1F37A8;
+  --primary-soft: #EEF1FD;
+  --on-primary: #FFFFFF;
+  --success: #0E8A5F;
+  --success-soft: #E6F6EF;
+  --danger: #D92D20;
+  --danger-soft: #FDECEA;
+  --warning: #B54708;
+  --warning-soft: #FEF4E6;
+  --streak: #F97316;
+  --shadow: 0 1px 2px rgb(16 24 40 / .04), 0 1px 3px rgb(16 24 40 / .06);
+  --shadow-lg: 0 12px 32px -8px rgb(16 24 40 / .18);
+  color-scheme: light;
+}
+.dark {
+  --bg: #0B0D12;
+  --surface: #14171F;
+  --surface-2: #1C2029;
+  --border: #262B36;
+  --text: #F2F4F7;
+  --text-2: #C4CAD4;
+  --text-3: #98A2B3;
+  --primary: #8098FF;
+  --primary-hover: #9AADFF;
+  --primary-soft: #1D2547;
+  --on-primary: #0B0D12;
+  --success: #32D583;
+  --success-soft: #0F2A1F;
+  --danger: #F97066;
+  --danger-soft: #3A1715;
+  --warning: #FDB022;
+  --warning-soft: #33240C;
+  --streak: #FB923C;
+  --shadow: 0 0 0 1px rgb(255 255 255 / .02);
+  --shadow-lg: 0 16px 40px -8px rgb(0 0 0 / .6);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-text-2: var(--text-2);
+  --color-text-3: var(--text-3);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+  --color-on-primary: var(--on-primary);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-streak: var(--streak);
+  --shadow-card: var(--shadow);
+  --shadow-float: var(--shadow-lg);
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    @apply bg-bg text-text font-sans antialiased;
+    font-feature-settings: "cv11", "ss01";
+    -webkit-tap-highlight-color: transparent;
+  }
+  :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 8px; }
+  ::selection { background: var(--primary-soft); }
+}
+
+/* Conteúdo HTML da teoria e das explicações */
+.rich ul { list-style: disc; padding-left: 1.25rem; margin: .375rem 0; }
+.rich li { margin: .25rem 0; }
+.rich b { font-weight: 650; color: var(--text); }
+.rich i { font-style: italic; }
+.ex { display: inline-block; padding: 1px 8px; border-radius: 8px; margin: 2px 2px; font-size: .92em; }
+.ex.ok { background: var(--success-soft); color: var(--success); }
+.ex.no { background: var(--danger-soft); color: var(--danger); text-decoration: line-through; text-decoration-thickness: 1px; }
+
+.tabular { font-variant-numeric: tabular-nums; }
+.pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+.pt-safe { padding-top: env(safe-area-inset-top); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

@@ -8,3 +8,4 @@ desktop.ini
 *.aab
 signing-key-info.txt
 testes-visuais/
+dist/

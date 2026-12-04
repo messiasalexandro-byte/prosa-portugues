@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Prosa · Aprenda Português</title>
+  <meta name="description" content="Aprenda português de verdade: acentuação, crase, concordância, regência, pontuação e muito mais, com teoria curta e exercícios.">
+  <meta name="theme-color" content="#2743C9">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Prosa">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topo" id="topo">
+      <button class="voltar" id="btn-voltar" aria-label="Voltar" hidden>
+        <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <h1 class="topo-titulo" id="topo-titulo">Prosa</h1>
+      <div class="topo-status" id="topo-status"></div>
+    </header>
+
+    <main id="tela" tabindex="-1"></main>
+
+    <nav class="barra" id="barra" aria-label="Navegação principal">
+      <a href="#/inicio" data-rota="inicio"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Início</span></a>
+      <a href="#/trilha" data-rota="trilha"><svg viewBox="0 0 24 24"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg><span>Lições</span></a>
+      <a href="#/treinar" data-rota="treinar"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span>Treinar</span></a>
+      <a href="#/duvidas" data-rota="duvidas"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Dúvidas</span></a>
+      <a href="#/perfil" data-rota="perfil"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg><span>Perfil</span></a>
+    </nav>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>Ative o JavaScript para usar o Prosa.</noscript>
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
