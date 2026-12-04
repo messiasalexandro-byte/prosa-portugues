@@ -29,3 +29,11 @@ Conversas com o Claude Code (Claude Opus 5.5) que criaram e evoluíram este apli
 3. **App instalável:** `manifest.json`, `service-worker.js` (offline) e ícones.
 4. **Testes** em navegador automático (Chromium), no celular (tema claro) e no computador (tema escuro): boas-vindas, Início, Lições, teoria, uma sessão completa de crase, resultado, Treinar, Dúvidas com busca, Perfil, revisão, relâmpago e ditado. Sem erros no console e sem rolagem lateral.
    - Correção feita a partir dos prints: a seta "voltar" aparecia em telas principais (o CSS sobrepunha o atributo `hidden`).
+
+### Publicação
+
+- Repositório público: https://github.com/messiasalexandro-byte/prosa-portugues (branch `main`).
+- Site no GitHub Pages: https://messiasalexandro-byte.github.io/prosa-portugues/
+- **APK Android 1.0.0** gerado pelo serviço do PWABuilder (pacote `io.github.messiasalexandro_byte.prosa`, Android 7 ou superior), publicado na release v1.0.0: https://github.com/messiasalexandro-byte/prosa-portugues/releases/latest/download/Prosa.apk
+- Arquivos de assinatura guardados **fora do repositório**, na pasta `Prosa - APK Android` da Área de Trabalho: `Prosa.apk`, `Prosa.aab` (para a Play Store), `signing.keystore` e `signing-key-info.txt` (senhas). Sem eles não dá para publicar atualizações que instalem por cima.
+- O Prosa foi acrescentado ao `.well-known/assetlinks.json` do site raiz `messiasalexandro-byte.github.io` (junto com o Fluxo), para o app abrir em tela cheia, sem barra de endereço. Verificação confirmada pela API do Google.
