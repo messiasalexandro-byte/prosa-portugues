@@ -67,3 +67,16 @@ Projeto Vite/React/TS, tokens de cor claro/escuro, componentes base (cartão, bo
 - **Perfil:** nível, XP de 30 dias, precisão por tipo, conquistas, ajustes (nome, tema, meta, sons, vibração, voz), lembrete diário no calendário (.ics), instalar app, backup/restauração (aceita backups do 1.0) e zerar.
 - **Assistente (IA):** cadastro e teste da chave, escolha do modelo (Opus 5.5 / Sonnet 5.5 / Haiku 5.5); **corretor de texto** com erros marcados no texto, regra, explicação, "aceitar" e cópia do texto revisado; **tutor** em chat com respostas em tempo real; **gerador de exercícios** que cria uma sessão inédita e coloca os erros na revisão.
 - Verificação: tipos sem erros, 270 testes passando e build de produção ok.
+
+### Etapa 6 — testes, publicação e APK 1.1.0
+- **Testes no navegador automático** (celular 390×844 no tema claro e computador 1280×800 no escuro): boas-vindas, Início, Lições, lição, prática com feedback, Treinar, relâmpago, ditado, simulado, Dúvidas, busca Ctrl K, Perfil e Assistente (sem chave, com chave, corretor, tutor com erro 429 simulado e gerador abrindo a sessão). IA testada com respostas simuladas, sem gastar créditos. Sem erros no console e sem rolagem lateral.
+- **Migração do 1.0 confirmada:** nome, XP, módulos e erros para revisar são trazidos automaticamente.
+- **Correções feitas a partir dos testes:**
+  - a animação de troca de telas montava a tela nova duas vezes e cancelava pedidos da IA em andamento;
+  - o progresso migrado só era gravado depois da primeira ação — agora é gravado na hora;
+  - mapa de calor esticado no computador; indicadores do Início compactos no celular; "1 dias" → "1 dia"; rótulos do filtro da trilha mais curtos.
+- Ponte para quem tem o 1.0 instalado: o service worker antigo se desliga e apaga o cache velho.
+- **Publicação:** branch `v2` levado ao `main`; o Pages passou a ser publicado pelo GitHub Actions (build automático a cada push). Site no ar com o 2.0 e funcionando offline: https://messiasalexandro-byte.github.io/prosa-portugues/
+- **APK 1.1.0** gerado com a **mesma chave** do 1.0 (impressão digital igual, instala por cima sem perder o progresso), publicado na release v1.1.0: https://github.com/messiasalexandro-byte/prosa-portugues/releases/latest/download/Prosa.apk
+- Na pasta `Prosa - APK Android` da Área de Trabalho: `Prosa.apk`/`Prosa.aab` agora são a 1.1.0; os da 1.0 ficaram como `Prosa-1.0.0.apk`/`.aab`. O `assetlinks.json` continua válido (verificado na API do Google).
+- Próximas atualizações do APK: `appVersionCode` 3 em diante, com a mesma chave.
