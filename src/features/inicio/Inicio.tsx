@@ -16,7 +16,7 @@ function Variacao({ atual, anterior, sufixo = '' }: { atual: number; anterior: n
   const Icone = d >= 0 ? ArrowUpRight : ArrowDownRight;
   return (
     <span className={cx('inline-flex items-center text-xs font-semibold', d >= 0 ? 'text-success' : 'text-danger')}>
-      <Icone className="size-3.5" />{d >= 0 ? '+' : ''}{d}{sufixo} <span className="ml-1 font-normal text-text-3">vs. semana anterior</span>
+      <Icone className="size-3.5" />{d >= 0 ? '+' : ''}{d}{sufixo} <span className="ml-1 hidden font-normal text-text-3 sm:inline">vs. semana anterior</span>
     </span>
   );
 }
@@ -75,21 +75,21 @@ export function Inicio() {
       </Card>
 
       {/* Indicadores */}
-      <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
-        <Card className="p-4">
-          <p className="flex items-center gap-1.5 text-sm text-text-2"><Flame className="size-4 text-streak" />Ofensiva</p>
+      <div className="mt-3 grid grid-cols-3 gap-2 sm:gap-3">
+        <Card className="p-3 sm:p-4">
+          <p className="flex items-center gap-1.5 text-xs text-text-2 sm:text-sm"><Flame className="size-4 text-streak" />Ofensiva</p>
           <p className="mt-1 text-2xl font-semibold tabular">{of} <span className="text-sm font-normal text-text-3">{of === 1 ? 'dia' : 'dias'}</span></p>
-          <p className="text-xs text-text-3">{xpHoje ? 'Hoje já contou ✓' : of ? 'Pratique hoje para manter' : 'Comece hoje sua sequência'}</p>
+          <p className="text-xs text-text-3">{xpHoje ? 'Hoje contou ✓' : of ? 'Pratique hoje' : 'Comece hoje'}</p>
         </Card>
-        <Card className="p-4">
-          <p className="flex items-center gap-1.5 text-sm text-text-2"><Zap className="size-4 text-primary" />XP na semana</p>
+        <Card className="p-3 sm:p-4">
+          <p className="flex items-center gap-1.5 text-xs text-text-2 sm:text-sm"><Zap className="size-4 text-primary" />XP<span className="hidden sm:inline">na semana</span><span className="sm:hidden">semana</span></p>
           <p className="mt-1 text-2xl font-semibold tabular">{semana}</p>
           <Variacao atual={semana} anterior={semanaAnt} />
         </Card>
-        <Card className="p-4">
-          <p className="flex items-center gap-1.5 text-sm text-text-2"><Target className="size-4 text-success" />Precisão (7 dias)</p>
+        <Card className="p-3 sm:p-4">
+          <p className="flex items-center gap-1.5 text-xs text-text-2 sm:text-sm"><Target className="size-4 text-success" />Precisão<span className="hidden sm:inline">(7 dias)</span></p>
           <p className="mt-1 text-2xl font-semibold tabular">{prec ?? '—'}{prec !== null && <span className="text-base">%</span>}</p>
-          {prec !== null && precAnt !== null ? <Variacao atual={prec} anterior={precAnt} sufixo=" p.p." /> : <p className="text-xs text-text-3">Responda questões para medir</p>}
+          {prec !== null && precAnt !== null ? <Variacao atual={prec} anterior={precAnt} sufixo=" p.p." /> : <p className="text-xs text-text-3">Sem dados</p>}
         </Card>
       </div>
 

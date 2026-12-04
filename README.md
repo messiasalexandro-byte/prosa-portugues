@@ -2,7 +2,7 @@
 
 Aplicativo para aprender a língua portuguesa (norma-padrão do Brasil, com o Novo Acordo Ortográfico), com lições curtas, exercícios com correção na hora, ditado por voz e revisão inteligente dos erros.
 
-Feito em HTML, CSS e JavaScript puro: sem instalação, sem build, sem dependências. Funciona offline e guarda o progresso apenas no aparelho de quem usa.
+**Versão 2.0:** React + Vite + TypeScript, Tailwind CSS, Motion e Zustand. Funciona offline (PWA), guarda o progresso apenas no aparelho de quem usa e tem um assistente de IA opcional (Claude), ativado com a chave da própria pessoa.
 
 **Acesse online:** https://messiasalexandro-byte.github.io/prosa-portugues/
 
@@ -16,32 +16,49 @@ Feito em HTML, CSS e JavaScript puro: sem instalação, sem build, sem dependên
 
 | Tela | O que faz |
 |---|---|
-| **Início** | Meta diária (XP), sequência de dias, semana, "continue de onde parou", atalhos de treino e a dúvida do dia |
-| **Lições** | 14 módulos em 3 níveis, cada um com teoria em cartões (com leitura em voz alta) e prática de 10 questões |
-| **Treinar** | Revisão de erros (repetição espaçada), treino misturado, desafio relâmpago de 60 s e ditado por voz |
-| **Dúvidas** | Consulta rápida de 32 pares que confundem (mal/mau, há/a, onde/aonde…) com busca sem acento |
-| **Perfil** | Nível, estatísticas, 12 conquistas, meta diária, tema claro/escuro, sons, instalar, backup e restauração |
+| **Início** | Anel da meta diária, próxima ação recomendada, ofensiva, XP da semana e precisão (com variação contra a semana anterior), mapa de calor de 12 semanas, domínio por tema e dúvida do dia |
+| **Lições** | 16 módulos em 3 níveis, teoria em cartões deslizáveis com leitura em voz alta, maestria e estrelas |
+| **Exercícios** | 6 tipos: múltipla escolha, complete (com teclado de acentos), verdadeiro ou falso, encontre o erro, ordene a frase e ditado; atalhos de teclado e "Explique melhor" com IA |
+| **Treinar** | Revisão espaçada (SM-2), misturado adaptativo, simulado com relatório por tema, ditado e desafio relâmpago de 60 s |
+| **Dúvidas** | 32 pares que confundem, com busca sem acento, e busca rápida geral (**Ctrl K** ou **/**) |
+| **Assistente** | Corretor de texto, tutor em chat e gerador de exercícios com IA (opcional, chave da Anthropic de quem usa) |
+| **Perfil** | Nível, XP de 30 dias, precisão por tipo, 16 conquistas, ajustes, lembrete diário no calendário, instalar, backup e restauração |
+
+### Sobre a IA
+
+Cada pessoa cola a própria chave da API da Anthropic no Assistente. A chave fica só no aparelho (não vai para o backup nem para o repositório) e o uso é cobrado na conta da própria pessoa. Sem chave, todo o resto funciona normalmente e offline.
+
+## Desenvolvimento
+
+```bash
+npm install
+npm run dev        # servidor local
+npm test           # testes de conteúdo e regras
+npm run build      # gera dist/ (publicado pelo GitHub Actions no Pages)
+```
+
+O código antigo (1.0) está em `legado/`.
 
 ### Conteúdo
 
 | Nível | Módulos |
 |---|---|
 | Básico | Sílabas e tonicidade · Acentuação gráfica · Ortografia · Os porquês · Palavras que confundem |
-| Intermediário | Crase · Concordância verbal · Concordância nominal · Pontuação e vírgula |
-| Avançado | Regência · Colocação pronominal · Verbos que dão trabalho · Hífen · Estilo e clareza |
+| Intermediário | Crase · Concordância verbal · Concordância nominal · Pontuação e vírgula · Coesão e conectivos |
+| Avançado | Regência · Colocação pronominal · Verbos que dão trabalho · Hífen · Estilo e clareza · Figuras de linguagem |
 
-São 162 exercícios (múltipla escolha e completar), 40 palavras de ditado e 32 dúvidas rápidas. Toda questão traz a explicação da regra depois da resposta.
+São 257 exercícios em 5 formatos, 40 palavras de ditado e 32 dúvidas rápidas. Toda questão traz a explicação da regra depois da resposta.
 
 ### Como o app ensina
 
 - **Teoria curta + prática imediata:** cada tópico cabe numa tela; os exemplos certos aparecem em verde e os errados, riscados em vermelho.
-- **Repetição espaçada:** questão errada volta no dia seguinte; acertou, volta em 3 dias, depois em 7; acertou de novo, sai da lista.
+- **Repetição espaçada (SM-2):** a questão errada volta no dia seguinte e, a cada acerto, o intervalo cresce conforme a facilidade daquela questão para você; dominada, sai da lista.
 - **Erro que se repete na sessão:** a questão errada volta no fim da mesma sessão, para fixar.
 - **Acento conta:** nas questões de digitar, "excecao" não vale "exceção" — o app avisa "Quase! Atenção aos acentos.".
 
 ### Atalhos de teclado (computador)
 
-`1`–`4` escolhem a opção · `Enter` verifica e continua
+`Ctrl K` ou `/` abre a busca · `1`–`9` escolhem a opção · `Enter` verifica e continua
 
 ## Estrutura
 

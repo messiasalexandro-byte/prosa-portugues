@@ -30,7 +30,7 @@ export function Trilha() {
       </header>
       <div className="-mx-4 overflow-x-auto px-4 pb-1">
         <Segmentado rotulo="Filtrar módulos" valor={filtro} onChange={setFiltro}
-          opcoes={[{ v: 'todos', r: 'Todos' }, { v: 'andamento', r: 'Em andamento' }, { v: 'concluidos', r: 'Concluídos' }, { v: 'novos', r: 'Não iniciados' }]} />
+          opcoes={[{ v: 'todos', r: 'Todos' }, { v: 'andamento', r: 'Fazendo' }, { v: 'concluidos', r: 'Concluídos' }, { v: 'novos', r: 'Novos' }]} />
       </div>
 
       {NIVEIS.map((n) => {

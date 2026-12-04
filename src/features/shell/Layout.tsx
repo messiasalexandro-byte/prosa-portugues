@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { NavLink, Outlet, useLocation } from 'react-router';
+import { NavLink, useLocation, useOutlet } from 'react-router';
 import { AnimatePresence, motion } from 'motion/react';
 import { BookOpen, Dumbbell, Flame, House, Search, Sparkles, UserRound, Zap } from 'lucide-react';
 import { useRegisterSW } from 'virtual:pwa-register/react';
@@ -118,7 +118,7 @@ export function Layout() {
         <main className="mx-auto w-full max-w-3xl px-4 pb-28 pt-2 lg:px-8 lg:pb-12 lg:pt-8">
           <AnimatePresence mode="wait">
             <motion.div key={loc.pathname} initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: .18 }}>
-              <Outlet />
+              <TelaCongelada />
             </motion.div>
           </AnimatePresence>
         </main>
@@ -147,4 +147,12 @@ export function Layout() {
       <Atualizacao />
     </div>
   );
+}
+
+/** Mantém a tela que está saindo como era durante a animação; sem isso a tela nova
+ *  apareceria dentro da antiga e seria montada duas vezes (cancelando pedidos em andamento). */
+function TelaCongelada() {
+  const tela = useOutlet();
+  const [congelada] = useState(tela);
+  return congelada;
 }

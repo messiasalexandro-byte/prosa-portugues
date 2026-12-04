@@ -116,3 +116,8 @@ export function dadosProgresso(): EstadoProgresso {
   const { comecar: _1, setNome: _2, setMeta: _3, marcarTeoria: _4, responder: _5, concluirSessao: _6, guardarExerciciosIA: _7, importar: _8, zerar: _9, ...dados } = s;
   return dados;
 }
+
+// Grava já na primeira abertura o progresso migrado do 1.0 (o persist só grava após uma mudança).
+try {
+  if (!localStorage.getItem(CHAVE_PROGRESSO) && localStorage.getItem('prosa:v1')) useProgresso.setState({});
+} catch { /* sem acesso ao armazenamento */ }

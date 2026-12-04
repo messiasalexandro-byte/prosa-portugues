@@ -34,25 +34,25 @@ export function MapaAtividade({ dias, hojeK, meta }: { dias: Record<string, numb
   const ativos = colunas.flat().filter((k) => k <= hojeK && (dias[k] ?? 0) > 0).length;
   return (
     <div>
-      <div className="flex gap-[3px]" role="img" aria-label={`Atividade das últimas 12 semanas: ${ativos} dias com prática.`} onPointerLeave={esconder}>
+      <div className="flex justify-center gap-[3px]" style={{ ['--c' as string]: 'clamp(12px, 5.2vw, 22px)' }} role="img" aria-label={`Atividade das últimas 12 semanas: ${ativos} dias com prática.`} onPointerLeave={esconder}>
         <div className="mr-1 flex flex-col gap-[3px] text-[10px] leading-none text-text-3">
-          {DIAS_SEMANA.map((d, i) => <span key={d} className="flex h-[var(--c)] items-center" style={{ ['--c' as string]: 'clamp(12px, 5.2vw, 18px)', visibility: i % 2 ? 'visible' : 'hidden' }}>{d}</span>)}
+          {DIAS_SEMANA.map((d, i) => <span key={d} className="flex h-[var(--c)] items-center" style={{ visibility: i % 2 ? 'visible' : 'hidden' }}>{d}</span>)}
         </div>
         {colunas.map((col, c) => (
-          <div key={c} className="flex flex-1 flex-col gap-[3px]">
+          <div key={c} className="flex flex-col gap-[3px]">
             {col.map((k) => {
               const futuro = k > hojeK;
               const v = dias[k] ?? 0;
               return (
                 <span key={k} onPointerEnter={(e) => !futuro && mostrar(e, <><b>{v} XP</b> · {fmtData(k)}</>)} onPointerDown={(e) => !futuro && mostrar(e, <><b>{v} XP</b> · {fmtData(k)}</>)}
-                  className={cx('aspect-square w-full rounded-[4px]', k === hojeK && 'ring-2 ring-primary ring-offset-1 ring-offset-surface')}
+                  className={cx('size-[var(--c)] rounded-[4px]', k === hojeK && 'ring-2 ring-primary ring-offset-1 ring-offset-surface')}
                   style={{ background: futuro ? 'transparent' : DEGRAUS[degrau(v, meta)] }} />
               );
             })}
           </div>
         ))}
       </div>
-      <div className="mt-3 flex items-center justify-end gap-1.5 text-[11px] text-text-3">
+      <div className="mt-3 flex items-center justify-center gap-1.5 text-[11px] text-text-3">
         Menos {DEGRAUS.map((c, i) => <span key={i} className="size-3 rounded-[3px]" style={{ background: c }} />)} Mais
       </div>
       {el}
