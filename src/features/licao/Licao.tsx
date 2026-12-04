@@ -30,7 +30,7 @@ export function Licao() {
     <div>
       <div className="mb-4 mt-1 flex items-center gap-2">
         <BotaoIcone aria-label="Voltar para Lições" onClick={() => nav('/licoes')}><ArrowLeft className="size-5" /></BotaoIcone>
-        <span className="text-sm text-text-3">{m.nivel} · {minutosEstimados(m)} min</span>
+        <span className="text-sm text-text-3">{m.area ? `Superior · ${m.area}` : m.nivel} · {minutosEstimados(m)} min</span>
       </div>
       <div className="flex items-center gap-4">
         <Selo cor={m.cor} tamanho={52}>{m.icone}</Selo>

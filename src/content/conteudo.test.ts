@@ -1,15 +1,24 @@
 import { describe, expect, it } from 'vitest';
 import { MODULOS } from './modulos';
+import { AREAS, NIVEIS } from './tipos';
 import { DITADO } from './ditado';
 import { DUVIDAS } from './duvidas';
 
 const todos = MODULOS.flatMap((m) => m.exercicios.map((e) => ({ m: m.id, e })));
 
 describe('conteúdo', () => {
-  it('tem 16 módulos com ids únicos e todos os níveis', () => {
-    expect(MODULOS).toHaveLength(16);
-    expect(new Set(MODULOS.map((m) => m.id)).size).toBe(16);
-    expect(new Set(MODULOS.map((m) => m.nivel))).toEqual(new Set(['Básico', 'Intermediário', 'Avançado']));
+  it('tem 30 módulos com ids únicos e todos os níveis', () => {
+    expect(MODULOS).toHaveLength(30);
+    expect(new Set(MODULOS.map((m) => m.id)).size).toBe(30);
+    expect(new Set(MODULOS.map((m) => m.nivel))).toEqual(new Set(NIVEIS));
+  });
+  it('módulos do Superior têm área, e só eles', () => {
+    for (const m of MODULOS) expect(!!m.area, m.id).toBe(m.nivel === 'Superior');
+    expect(new Set(MODULOS.filter((m) => m.area).map((m) => m.area))).toEqual(new Set(AREAS));
+  });
+  it('não há exercício idêntico repetido', () => {
+    const qs = todos.map(({ e: { id: _id, e: _expl, ...resto } }) => JSON.stringify(resto));
+    expect(new Set(qs).size).toBe(qs.length);
   });
   it('ids de exercícios são únicos', () => {
     const ids = todos.map((x) => x.e.id);

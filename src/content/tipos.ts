@@ -1,5 +1,9 @@
 /* Tipos do conteúdo pedagógico do Prosa. Os textos de teoria e explicação são HTML estático (confiável). */
-export type Nivel = 'Básico' | 'Intermediário' | 'Avançado';
+export type Nivel = 'Básico' | 'Intermediário' | 'Avançado' | 'Superior';
+export const NIVEIS: Nivel[] = ['Básico', 'Intermediário', 'Avançado', 'Superior'];
+/** Áreas do nível Superior (conteúdo de faculdade). */
+export type Area = 'Escrita acadêmica' | 'Gramática' | 'Linguística' | 'Literatura';
+export const AREAS: Area[] = ['Escrita acadêmica', 'Gramática', 'Linguística', 'Literatura'];
 
 interface Base {
   id: string;
@@ -24,6 +28,8 @@ export interface Modulo {
   id: string;
   titulo: string;
   nivel: Nivel;
+  /** só no nível Superior */
+  area?: Area;
   icone: string;
   cor: string;
   resumo: string;

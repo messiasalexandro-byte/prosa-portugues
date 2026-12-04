@@ -17,12 +17,12 @@ Aplicativo para aprender a língua portuguesa (norma-padrão do Brasil, com o No
 | Tela | O que faz |
 |---|---|
 | **Início** | Anel da meta diária, próxima ação recomendada, ofensiva, XP da semana e precisão (com variação contra a semana anterior), mapa de calor de 12 semanas, domínio por tema e dúvida do dia |
-| **Lições** | 16 módulos em 3 níveis, teoria em cartões deslizáveis com leitura em voz alta, maestria e estrelas |
+| **Lições** | 30 módulos em 4 níveis (incluindo o **Superior**, com conteúdo de faculdade), teoria em cartões deslizáveis com leitura em voz alta, maestria e estrelas |
 | **Exercícios** | 6 tipos: múltipla escolha, complete (com teclado de acentos), verdadeiro ou falso, encontre o erro, ordene a frase e ditado; atalhos de teclado e "Explique melhor" com IA |
 | **Treinar** | Revisão espaçada (SM-2), misturado adaptativo, simulado com relatório por tema, ditado e desafio relâmpago de 60 s |
 | **Dúvidas** | 32 pares que confundem, com busca sem acento, e busca rápida geral (**Ctrl K** ou **/**) |
 | **Assistente** | Corretor de texto, tutor em chat e gerador de exercícios com IA (opcional, chave da Anthropic de quem usa) |
-| **Perfil** | Nível, XP de 30 dias, precisão por tipo, 16 conquistas, ajustes, lembrete diário no calendário, instalar, backup e restauração |
+| **Perfil** | Nível, XP de 30 dias, precisão por tipo, 17 conquistas, ajustes, lembrete diário no calendário, instalar, backup e restauração |
 
 ### Sobre a IA
 
@@ -46,8 +46,9 @@ O código antigo (1.0) está em `legado/`.
 | Básico | Sílabas e tonicidade · Acentuação gráfica · Ortografia · Os porquês · Palavras que confundem |
 | Intermediário | Crase · Concordância verbal · Concordância nominal · Pontuação e vírgula · Coesão e conectivos |
 | Avançado | Regência · Colocação pronominal · Verbos que dão trabalho · Hífen · Estilo e clareza · Figuras de linguagem |
+| **Superior** (faculdade) | **Escrita acadêmica:** Gêneros acadêmicos · Citações e referências (ABNT, NBR 10520:2023) · Linguagem acadêmica e argumentação — **Gramática:** Estrutura e formação de palavras · Análise sintática · Período composto e vozes verbais — **Linguística:** Fonética e fonologia · Variação linguística · Semântica e pragmática · História da língua — **Literatura:** do Trovadorismo ao Arcadismo · do Romantismo ao Simbolismo · Modernismo e contemporâneos · Gêneros e análise literária |
 
-São 257 exercícios em 5 formatos, 40 palavras de ditado e 32 dúvidas rápidas. Toda questão traz a explicação da regra depois da resposta.
+São 472 exercícios em 5 formatos, 40 palavras de ditado e 32 dúvidas rápidas. Toda questão traz a explicação da regra depois da resposta.
 
 ### Como o app ensina
 

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion } from 'motion/react';
 import { BookOpen, Brain, Sparkles } from 'lucide-react';
 import { Botao, Card, cx } from '../../design/ui';
+import { MODULOS } from '../../content/modulos';
 import { useProgresso } from '../../store/progresso';
 
 const METAS = [
@@ -21,7 +22,7 @@ export function BoasVindas() {
         <h1 className="mt-6 text-3xl font-semibold tracking-tight">Português sem mistério.</h1>
         <p className="mt-2 text-text-2">Lições curtas, exercícios na hora, revisão inteligente dos seus erros e um assistente com IA.</p>
         <ul className="mt-6 space-y-3 text-sm text-text-2">
-          <li className="flex items-center gap-3"><BookOpen className="size-5 text-primary" />16 módulos, do básico ao avançado</li>
+          <li className="flex items-center gap-3"><BookOpen className="size-5 text-primary" />{MODULOS.length} módulos, do básico ao nível superior</li>
           <li className="flex items-center gap-3"><Brain className="size-5 text-primary" />Repetição espaçada: você revisa no momento certo</li>
           <li className="flex items-center gap-3"><Sparkles className="size-5 text-primary" />Corretor de textos e tutor com IA (opcional)</li>
         </ul>

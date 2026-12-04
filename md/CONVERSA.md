@@ -80,3 +80,23 @@ Projeto Vite/React/TS, tokens de cor claro/escuro, componentes base (cartão, bo
 - **APK 1.1.0** gerado com a **mesma chave** do 1.0 (impressão digital igual, instala por cima sem perder o progresso), publicado na release v1.1.0: https://github.com/messiasalexandro-byte/prosa-portugues/releases/latest/download/Prosa.apk
 - Na pasta `Prosa - APK Android` da Área de Trabalho: `Prosa.apk`/`Prosa.aab` agora são a 1.1.0; os da 1.0 ficaram como `Prosa-1.0.0.apk`/`.aab`. O `assetlinks.json` continua válido (verificado na API do Google).
 - Próximas atualizações do APK: `appVersionCode` 3 em diante, com a mesma chave.
+
+## 3. Conteúdo de faculdade (nível Superior) — 04/12/2026
+
+**Pedido:** "Quero que nesse aplicativo tenha conteúdo de faculdade."
+
+### Decisões (respondidas pelo usuário)
+- Áreas: **escrita acadêmica, gramática de nível superior, linguística (curso de Letras) e literatura** — todas.
+- Formato: um **4º nível, "Superior"**, na mesma trilha, com teoria em cartões, prática e revisão como os demais.
+
+### O que foi feito
+- **14 módulos novos, 215 exercícios** (o app passa a ter 30 módulos e 472 exercícios):
+  - **Escrita acadêmica:** Gêneros acadêmicos (resumo, resenha, fichamento, artigo IMRaD, TCC, apêndice × anexo); Citações e referências pela ABNT — já com a **NBR 10520:2023** (sobrenome em maiúsculas e minúsculas entre parênteses, página opcional na citação indireta, et al. a partir de 4 autores) e a NBR 6023; Linguagem acadêmica e argumentação (impessoalidade, modalização, tipos de argumento, operadores, falácias).
+  - **Gramática:** Estrutura e formação de palavras; Análise sintática (termos da oração); Período composto e vozes verbais.
+  - **Linguística:** Fonética e fonologia; Variação linguística; Semântica e pragmática (Grice, atos de fala, dêixis); História da língua portuguesa.
+  - **Literatura:** do Trovadorismo ao Arcadismo; do Romantismo ao Simbolismo; Modernismo e contemporâneos (incluindo Pessoa e Saramago); Gêneros e análise literária (narrador, discurso, metrificação, rima, intertextualidade). Trechos citados só de autores em domínio público.
+- Conteúdo escrito em paralelo por quatro assistentes especializados, com fatos e normas conferidos na web, e revisado questão por questão. Pontos em que gramáticos divergem ficaram fora dos exercícios.
+- **Lições:** filtro por nível (Básico, Intermediário, Avançado, Superior) e o Superior agrupado pelas 4 áreas; a lição mostra "Superior · área".
+- O treino misturado e o simulado só incluem módulos do Superior que a pessoa já começou; o relâmpago não inclui o Superior.
+- Nova conquista **"Universitário"** (concluir o nível Superior) e opção "Superior" no gerador de exercícios com IA.
+- Testes: 487 passando (novos: níveis e áreas consistentes, nenhum exercício duplicado — um repetido foi trocado).

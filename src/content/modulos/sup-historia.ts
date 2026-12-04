@@ -1,0 +1,158 @@
+import type { Modulo } from '../tipos';
+
+const modulo: Modulo = {
+  id: 'sup-historia',
+  titulo: 'História da língua portuguesa',
+  nivel: 'Superior',
+  icone: '📜',
+  cor: '#78716C',
+  resumo: 'Do latim vulgar ao português de hoje: romanização, influências, mudanças e expansão pelo mundo.',
+  teoria: [
+    {
+      h: 'Do latim vulgar ao romance',
+      p: 'O português vem do <b>latim vulgar</b>, a língua falada por soldados, colonos e comerciantes romanos — diferente do <b>latim clássico</b>, escrito pelos autores literários. Muitas palavras nossas vêm da forma popular: <i>cavalo</i> de <i>caballus</i> (não do clássico <i>equus</i>), <i>boca</i> de <i>bucca</i> (não de <i>os</i>).<br>A <b>romanização</b> da Península Ibérica começou em 218 a.C., durante a Segunda Guerra Púnica, e impôs o latim às populações locais.',
+    },
+    {
+      h: 'Substrato e superstrato',
+      p: '<ul><li><b>Substrato</b>: línguas faladas antes da chegada do latim (de celtas, iberos, lusitanos), que deixaram marcas no latim da região.</li><li><b>Superstrato germânico</b>: a partir do séc. V, suevos e visigodos se instalaram na península. Ex.: <i>guerra</i>, <i>branco</i>, <i>roubar</i>, <i>elmo</i>.</li><li><b>Árabe</b>: a partir de 711, os muçulmanos ocuparam grande parte da península; por isso há centenas de arabismos — <i>alface</i>, <i>azeite</i>, <i>almofada</i>, <i>arroz</i>, <i>açúcar</i>, <i>oxalá</i>. Muitos começam pelo artigo árabe <i>al-</i>. (Alguns autores classificam o árabe como adstrato.)</li></ul>',
+    },
+    {
+      h: 'Galego-português e fases do português',
+      p: 'No noroeste da península formou-se o <b>galego-português</b>, língua das cantigas trovadorescas. Um dos documentos mais antigos é o <b>Testamento de D. Afonso II</b> (1214).<br>Com a independência de Portugal e o avanço para o sul, português e galego se separaram. Costuma-se dividir a história em <b>português arcaico</b>, <b>médio</b> e <b>moderno</b> (os limites variam conforme o autor). Marcos da transição para a fase moderna: as gramáticas de Fernão de Oliveira (1536) e João de Barros (1540) e <i>Os Lusíadas</i> (1572).',
+    },
+    {
+      h: 'Palavras populares e eruditas',
+      p: 'Palavras <b>populares</b> vieram do latim falado e sofreram toda a evolução fonética; <b>eruditas</b> foram tomadas depois do latim escrito, quase sem mudanças. Quando a mesma origem gera duas ou mais palavras, temos <b>formas divergentes</b>:<ul><li><i>planu</i> &gt; <b>chão</b> (popular) / <b>plano</b> (erudita)</li><li><i>macula</i> &gt; <b>mancha</b>, <b>mágoa</b> (populares) / <b>mácula</b> (erudita)</li><li><i>integru</i> &gt; <b>inteiro</b> / <b>íntegro</b></li><li><i>operariu</i> &gt; <b>obreiro</b> / <b>operário</b></li></ul>',
+    },
+    {
+      h: 'Metaplasmos',
+      p: '<b>Metaplasmos</b> são mudanças fonéticas regulares na passagem do latim ao português.<ul><li>Queda (síncope) de <b>-l-</b> intervocálico: <i>salire</i> &gt; <i>sair</i>, <i>dolore</i> &gt; <i>dor</i>, <i>caelu</i> &gt; <i>céu</i>.</li><li>Queda de <b>-n-</b> intervocálico: <i>luna</i> &gt; <i>lua</i>, <i>manu</i> &gt; <i>mão</i>, <i>corona</i> &gt; <i>coroa</i>.</li><li><b>Sonorização</b> de surdas entre vogais: <i>lupu</i> &gt; <i>lobo</i>, <i>vita</i> &gt; <i>vida</i>, <i>acutu</i> &gt; <i>agudo</i>.</li><li><i>pl-</i>, <i>cl-</i>, <i>fl-</i> &gt; <b>ch-</b>: <i>pluvia</i> &gt; <i>chuva</i>, <i>clave</i> &gt; <i>chave</i>, <i>flamma</i> &gt; <i>chama</i>.</li></ul>',
+    },
+    {
+      h: 'Expansão e português no Brasil',
+      p: 'A expansão ultramarina, iniciada com a tomada de Ceuta (1415), levou o português à África, à Ásia e à América. No Brasil, a língua entrou em contato com línguas <b>indígenas</b> — sobretudo do tronco tupi — e <b>africanas</b>, trazidas pelos escravizados.<ul><li>Do tupi: <i>abacaxi</i>, <i>jabuti</i>, <i>mandioca</i>, <i>capim</i>, <i>pipoca</i>.</li><li>De línguas africanas (sobretudo bantas): <i>quitanda</i>, <i>cafuné</i>, <i>moleque</i>, <i>caçula</i>, <i>quilombo</i>.</li></ul>',
+    },
+    {
+      h: 'Lusofonia e ortografia',
+      p: 'A <b>CPLP</b> (Comunidade dos Países de Língua Portuguesa), criada em 1996, reúne nove países: Angola, Brasil, Cabo Verde, Guiné-Bissau, Guiné Equatorial, Moçambique, Portugal, São Tomé e Príncipe e Timor-Leste.<br>O <b>Acordo Ortográfico de 1990</b> unificou boa parte da grafia. No Brasil, passou a valer em 2009 e tornou-se <b>obrigatório em 1º de janeiro de 2016</b>. Entre as mudanças: fim do trema (<i>linguiça</i>), <i>ideia</i> sem acento, <i>voo</i> sem circunflexo e alfabeto com 26 letras (k, w, y).',
+    },
+  ],
+  exercicios: [
+    {
+      id: 'sh1',
+      t: 'mc',
+      q: 'De qual variedade do latim o português se originou diretamente?',
+      o: ['Latim vulgar', 'Latim clássico', 'Latim eclesiástico', 'Latim medieval escrito'],
+      a: 0,
+      e: 'As línguas românicas nasceram do <b>latim vulgar</b>, a modalidade falada no cotidiano.',
+    },
+    {
+      id: 'sh2',
+      t: 'mc',
+      q: '"Cavalo" vem do latim vulgar "caballus". Qual era a palavra correspondente no latim clássico?',
+      o: ['equus', 'canis', 'domus', 'bucca'],
+      a: 0,
+      e: 'O clássico dizia <i>equus</i> (que sobrevive no erudito <i>equino</i>); o povo dizia <i>caballus</i>.',
+    },
+    {
+      id: 'sh3',
+      t: 'mc',
+      q: 'Palavras como "alface", "azeite" e "almofada" vieram para o português do:',
+      o: ['árabe', 'germânico', 'tupi', 'grego'],
+      a: 0,
+      e: 'São <b>arabismos</b>, deixados pela presença árabe na Península Ibérica a partir de 711; muitos trazem o artigo <i>al-</i>.',
+    },
+    {
+      id: 'sh4',
+      t: 'mc',
+      q: 'Qual palavra é de origem germânica?',
+      o: ['guerra', 'açúcar', 'jabuti', 'quitanda'],
+      a: 0,
+      e: '<i>Guerra</i> é germanismo; <i>açúcar</i> é arabismo, <i>jabuti</i> vem do tupi e <i>quitanda</i>, de língua africana.',
+    },
+    {
+      id: 'sh5',
+      t: 'mc',
+      q: 'As línguas faladas na Península Ibérica antes da chegada do latim, como as dos celtas e dos iberos, formam o:',
+      o: ['substrato', 'superstrato', 'adstrato', 'latim vulgar'],
+      a: 0,
+      e: '<b>Substrato</b>: língua anterior, dominada pela que se impôs, mas que nela deixa marcas.',
+    },
+    {
+      id: 'sh6',
+      t: 'mc',
+      q: 'No par "chão" / "plano", ambas vindas do latim "planu", a forma erudita é:',
+      o: ['plano', 'chão', 'as duas', 'nenhuma das duas'],
+      a: 0,
+      e: '<i>Plano</i> conserva a forma latina (erudita); <i>chão</i> passou pela evolução popular (pl- &gt; ch-, queda do -n-).',
+    },
+    {
+      id: 'sh7',
+      t: 'mc',
+      q: 'Qual palavra NÃO deriva do latim "macula"?',
+      o: ['máquina', 'mancha', 'mágoa', 'mácula'],
+      a: 0,
+      e: '<i>Mancha</i>, <i>mágoa</i> e <i>mácula</i> são formas divergentes de <i>macula</i>. <i>Máquina</i> vem do latim <i>machina</i>.',
+    },
+    {
+      id: 'sh8',
+      t: 'mc',
+      q: 'Na passagem "luna" > "lua" e "manu" > "mão", qual fenômeno ocorreu?',
+      o: ['Queda do -n- intervocálico', 'Sonorização de consoante surda', 'Queda do -l- intervocálico', 'Palatalização de pl-'],
+      a: 0,
+      e: 'O <b>-n-</b> entre vogais caiu, muitas vezes deixando nasalidade na vogal anterior (<i>mão</i>).',
+    },
+    {
+      id: 'sh9',
+      t: 'mc',
+      q: 'Qual destas palavras veio do tupi?',
+      o: ['abacaxi', 'cafuné', 'almofada', 'branco'],
+      a: 0,
+      e: '<i>Abacaxi</i> é tupinismo. <i>Cafuné</i> vem de língua africana; <i>almofada</i>, do árabe; <i>branco</i>, do germânico.',
+    },
+    {
+      id: 'sh10',
+      t: 'vf',
+      q: '"Quitanda", "cafuné" e "moleque" são palavras de origem africana.',
+      a: true,
+      e: 'Vieram de línguas bantas trazidas pelos africanos escravizados para o Brasil.',
+    },
+    {
+      id: 'sh11',
+      t: 'vf',
+      q: 'No Brasil, o Acordo Ortográfico de 1990 se tornou obrigatório em 1º de janeiro de 2016.',
+      a: true,
+      e: 'Após um período de transição iniciado em 2009, a nova ortografia passou a ser <b>obrigatória</b> em 2016.',
+    },
+    {
+      id: 'sh12',
+      t: 'vf',
+      q: 'Em "salire" > "sair", houve sonorização de uma consoante surda.',
+      a: false,
+      e: 'Houve <b>queda do -l-</b> intervocálico. Sonorização é, por exemplo, <i>lupu</i> &gt; <i>lobo</i>.',
+    },
+    {
+      id: 'sh13',
+      t: 'fill',
+      q: 'Na Idade Média, a língua do noroeste da Península Ibérica, usada nas cantigas trovadorescas, era o ___.',
+      a: ['galego-português', 'galego português', 'galaico-português'],
+      e: 'O <b>galego-português</b> é a fase comum do galego e do português.',
+    },
+    {
+      id: 'sh14',
+      t: 'fill',
+      q: 'Mudanças fonéticas regulares na passagem do latim ao português, como "lupu" > "lobo", chamam-se ___.',
+      a: ['metaplasmos', 'metaplasmo'],
+      e: '<b>Metaplasmos</b> podem ser quedas, acréscimos, trocas ou transposições de sons.',
+    },
+    {
+      id: 'sh15',
+      t: 'ordem',
+      q: 'Monte a frase na ordem correta.',
+      a: ['A', 'CPLP', 'reúne', 'nove', 'países', 'lusófonos.'],
+      e: 'A <b>Comunidade dos Países de Língua Portuguesa</b> foi criada em 1996.',
+    },
+  ],
+};
+
+export default modulo;

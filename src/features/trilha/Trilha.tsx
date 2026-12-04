@@ -1,24 +1,24 @@
 import { useState } from 'react';
 import { Link } from 'react-router';
-import { Check, Clock, Star } from 'lucide-react';
+import { Check, Clock, GraduationCap, Star } from 'lucide-react';
 import { Barra, Card, Segmentado, Selo, TituloSecao, cx } from '../../design/ui';
 import { MODULOS } from '../../content/modulos';
-import type { Nivel } from '../../content/tipos';
+import { AREAS, NIVEIS, type Modulo, type Nivel } from '../../content/tipos';
 import { useProgresso } from '../../store/progresso';
 import { concluido, estrelas, maestria, minutosEstimados } from '../../domain/maestria';
 
 type Filtro = 'todos' | 'andamento' | 'concluidos' | 'novos';
-const NIVEIS: Nivel[] = ['Básico', 'Intermediário', 'Avançado'];
 
 export function Trilha() {
   const s = useProgresso();
   const [filtro, setFiltro] = useState<Filtro>('todos');
+  const [nivel, setNivel] = useState<Nivel | 'todos'>('todos');
   const status = (id: string) => {
     const m = MODULOS.find((x) => x.id === id)!;
     if (concluido(m, s)) return 'concluidos';
     return s.modulos[id]?.vezes || s.modulos[id]?.teoria ? 'andamento' : 'novos';
   };
-  const lista = MODULOS.filter((m) => filtro === 'todos' || status(m.id) === filtro);
+  const lista = MODULOS.filter((m) => (filtro === 'todos' || status(m.id) === filtro) && (nivel === 'todos' || m.nivel === nivel));
   const nConc = MODULOS.filter((m) => concluido(m, s)).length;
 
   return (
@@ -28,6 +28,15 @@ export function Trilha() {
         <p className="mt-1 text-sm text-text-2">{nConc} de {MODULOS.length} módulos concluídos</p>
         <Barra valor={(nConc / MODULOS.length) * 100} cor="var(--success)" className="mt-3" />
       </header>
+      <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-2" role="group" aria-label="Filtrar por nível">
+        {(['todos', ...NIVEIS] as const).map((n) => (
+          <button key={n} onClick={() => setNivel(n)} aria-pressed={nivel === n}
+            className={cx('flex shrink-0 items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-sm font-semibold transition',
+              nivel === n ? 'border-primary bg-primary text-on-primary' : 'border-border bg-surface text-text-2 hover:bg-surface-2')}>
+            {n === 'Superior' && <GraduationCap className="size-4" />}{n === 'todos' ? 'Todos os níveis' : n}
+          </button>
+        ))}
+      </div>
       <div className="-mx-4 overflow-x-auto px-4 pb-1">
         <Segmentado rotulo="Filtrar módulos" valor={filtro} onChange={setFiltro}
           opcoes={[{ v: 'todos', r: 'Todos' }, { v: 'andamento', r: 'Fazendo' }, { v: 'concluidos', r: 'Concluídos' }, { v: 'novos', r: 'Novos' }]} />
@@ -36,11 +45,39 @@ export function Trilha() {
       {NIVEIS.map((n) => {
         const mods = lista.filter((m) => m.nivel === n);
         if (!mods.length) return null;
-        return (
+        if (n !== 'Superior') return (
           <section key={n}>
             <TituloSecao>{n}</TituloSecao>
-            <div className="grid gap-3 sm:grid-cols-2">
-              {mods.map((m) => {
+            {grade(mods)}
+          </section>
+        );
+        return (
+          <section key={n}>
+            <TituloSecao>Superior · conteúdo de faculdade</TituloSecao>
+            <Card className="mb-1 flex items-start gap-3 bg-primary-soft p-4">
+              <GraduationCap className="mt-0.5 size-5 shrink-0 text-primary" />
+              <p className="text-sm text-text-2">Escrita acadêmica (ABNT, resenha, artigo), gramática de nível superior, linguística e literatura — para quem faz faculdade, Letras ou se prepara para concursos.</p>
+            </Card>
+            {AREAS.map((a) => {
+              const daArea = mods.filter((m) => m.area === a);
+              return daArea.length ? (
+                <div key={a}>
+                  <h3 className="mb-2 mt-5 text-sm font-semibold text-text-2">{a}</h3>
+                  {grade(daArea)}
+                </div>
+              ) : null;
+            })}
+          </section>
+        );
+      })}
+      {!lista.length && <p className="py-10 text-center text-sm text-text-3">Nenhum módulo com esse filtro.</p>}
+    </div>
+  );
+
+  function grade(mods: Modulo[]) {
+    return (
+      <div className="grid gap-3 sm:grid-cols-2">
+        {mods.map((m) => {
                 const mae = maestria(m, s);
                 const est = estrelas(s.modulos[m.id]?.melhor ?? 0);
                 const ok = concluido(m, s);
@@ -68,11 +105,8 @@ export function Trilha() {
                     </Card>
                   </Link>
                 );
-              })}
-            </div>
-          </section>
-        );
-      })}
-    </div>
-  );
+        })}
+      </div>
+    );
+  }
 }

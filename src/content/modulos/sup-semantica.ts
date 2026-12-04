@@ -1,0 +1,158 @@
+import type { Modulo } from '../tipos';
+
+const modulo: Modulo = {
+  id: 'sup-semantica',
+  titulo: 'Semântica e pragmática',
+  nivel: 'Superior',
+  icone: '💬',
+  cor: '#9333EA',
+  resumo: 'O sentido das palavras e frases e o que os falantes realmente querem dizer quando falam.',
+  teoria: [
+    {
+      h: 'Denotação e relações de sentido',
+      p: '<b>Denotação</b>: sentido literal, de dicionário. <b>Conotação</b>: sentido figurado ou afetivo — "Ele tem um <i>coração de pedra</i>".<ul><li><b>Sinonímia</b>: sentidos equivalentes num contexto — <i>morrer</i> / <i>falecer</i>.</li><li><b>Antonímia</b>: sentidos opostos — <i>quente</i> / <i>frio</i>.</li><li><b>Hiperonímia</b> e <b>hiponímia</b>: relação do geral ao específico. <i>Flor</i> é hiperônimo de <i>rosa</i>; <i>rosa</i> é hipônimo de <i>flor</i>.</li></ul>',
+    },
+    {
+      h: 'Polissemia, homonímia e paronímia',
+      p: '<ul><li><b>Polissemia</b>: uma palavra com vários sentidos relacionados — <i>pé</i> da pessoa, da mesa, de alface.</li><li><b>Homonímia</b>: palavras diferentes que coincidem na forma. <b>Homógrafas</b>: mesma escrita, som diferente — <i>colher</i> [ɛ] (substantivo) × <i>colher</i> [e] (verbo). <b>Homófonas</b>: mesmo som, escrita diferente — <i>cela</i> × <i>sela</i>, <i>concerto</i> × <i>conserto</i>. <b>Homônimas perfeitas</b>: mesma escrita e som — <i>são</i> (sadio), <i>são</i> (santo), <i>são</i> (verbo ser).</li><li><b>Paronímia</b>: formas parecidas, mas não iguais — <i>comprimento</i> × <i>cumprimento</i>, <i>eminente</i> × <i>iminente</i>.</li></ul>',
+    },
+    {
+      h: 'Ambiguidade',
+      p: 'Um enunciado é ambíguo quando admite mais de uma interpretação.<ul><li><b>Lexical</b>: vem de uma palavra com mais de um sentido — "O <i>banco</i> estava lotado" (instituição financeira ou assento?).</li><li><b>Estrutural</b> (sintática): vem da organização da frase — "Vi o homem com o binóculo" (quem estava com o binóculo?).</li></ul>Em textos argumentativos e técnicos, a ambiguidade deve ser evitada; no humor e na publicidade, costuma ser explorada de propósito.',
+    },
+    {
+      h: 'Pressuposto e subentendido',
+      p: '<b>Pressuposto</b>: informação marcada na própria frase por certas palavras e que se mantém mesmo se a frase for negada. "Pedro <i>parou de</i> fumar" pressupõe que Pedro fumava — e "Pedro não parou de fumar" também.<br><b>Subentendido</b>: inferência que depende do contexto e que o falante pode negar ter feito. "Está calor aqui, né?" pode sugerir "abra a janela" — mas quem disse pode alegar que só comentou o tempo.',
+    },
+    {
+      h: 'Implicaturas: as máximas de Grice',
+      p: 'Para H. P. Grice, a conversa segue o <b>Princípio da Cooperação</b>, com quatro máximas:<ul><li><b>Quantidade</b>: seja tão informativo quanto necessário, nem mais nem menos.</li><li><b>Qualidade</b>: não diga o que acredita ser falso nem aquilo de que não tem provas.</li><li><b>Relação</b>: seja relevante.</li><li><b>Modo</b>: seja claro, breve e ordenado; evite obscuridade e ambiguidade.</li></ul>Quando alguém parece violar uma máxima, o ouvinte infere um sentido extra: a <b>implicatura</b>. "— Ela é boa aluna? — Ela é pontual." implica que não é tão boa assim.',
+    },
+    {
+      h: 'Atos de fala',
+      p: 'Para J. L. Austin, falar é <b>agir</b>: "Declaro aberta a sessão" realiza a ação que nomeia. Todo enunciado tem três dimensões:<ul><li><b>Locucionária</b>: o ato de dizer algo com sentido.</li><li><b>Ilocucionária</b>: a ação realizada ao dizer — prometer, ordenar, pedir, advertir.</li><li><b>Perlocucionária</b>: o efeito produzido no ouvinte — convencer, assustar, acalmar.</li></ul>J. R. Searle distinguiu <b>atos diretos</b> ("Passe o sal.") e <b>indiretos</b>: "Você pode passar o sal?" tem forma de pergunta, mas funciona como pedido.',
+    },
+    {
+      h: 'Dêixis',
+      p: 'Os <b>dêiticos</b> são expressões cujo referente só se identifica pela situação de fala — quem fala, onde e quando.<ul><li><b>Pessoal</b>: <i>eu</i>, <i>você</i>, <i>nós</i>, <i>meu</i>.</li><li><b>Espacial</b>: <i>aqui</i>, <i>ali</i>, <i>este</i>, <i>esse</i>, <i>aquele</i>.</li><li><b>Temporal</b>: <i>agora</i>, <i>hoje</i>, <i>ontem</i>, <i>amanhã</i>.</li></ul>Um bilhete com "Volto amanhã, me espere aqui" é ininteligível se não soubermos quem o escreveu, onde e quando.',
+    },
+  ],
+  exercicios: [
+    {
+      id: 'se1',
+      t: 'mc',
+      q: 'Em relação a "mamífero", a palavra "baleia" é um:',
+      o: ['hipônimo', 'hiperônimo', 'antônimo', 'parônimo'],
+      a: 0,
+      e: '<i>Baleia</i> é um tipo de mamífero, logo é <b>hipônimo</b>; <i>mamífero</i> é o hiperônimo.',
+    },
+    {
+      id: 'se2',
+      t: 'mc',
+      q: '"Concerto" (apresentação musical) e "conserto" (reparo) são:',
+      o: ['homófonos', 'homógrafos', 'parônimos', 'sinônimos'],
+      a: 0,
+      e: 'Mesma pronúncia e grafias diferentes: <b>homófonos</b> heterográficos.',
+    },
+    {
+      id: 'se3',
+      t: 'mc',
+      q: '"Comprimento" e "cumprimento" são exemplos de:',
+      o: ['parônimos', 'homônimos perfeitos', 'antônimos', 'hiperônimos'],
+      a: 0,
+      e: 'Formas muito parecidas, mas não idênticas, com sentidos distintos: <b>parônimos</b>.',
+    },
+    {
+      id: 'se4',
+      t: 'mc',
+      q: '"Vi o homem com o binóculo." Que tipo de ambiguidade há nessa frase?',
+      o: ['Estrutural', 'Lexical', 'Fonológica', 'Nenhuma'],
+      a: 0,
+      e: 'A dúvida vem da estrutura: "com o binóculo" pode se ligar a <i>vi</i> ou a <i>o homem</i>. É ambiguidade <b>estrutural</b>.',
+    },
+    {
+      id: 'se5',
+      t: 'mc',
+      q: 'Qual informação é pressuposta em "Joana voltou a estudar inglês"?',
+      o: ['Joana já estudou inglês antes', 'Joana fala inglês fluentemente', 'Joana vai viajar para o exterior', 'Joana não gosta de inglês'],
+      a: 0,
+      e: '<i>Voltar a</i> marca o <b>pressuposto</b> de que a ação já ocorreu antes.',
+    },
+    {
+      id: 'se6',
+      t: 'mc',
+      q: 'Uma carta de recomendação diz apenas: "O candidato tem ótima caligrafia." Que máxima de Grice parece violada, gerando a implicatura de que o candidato não é bom?',
+      o: ['Quantidade', 'Qualidade', 'Modo', 'Cortesia'],
+      a: 0,
+      e: 'A carta informa menos do que o necessário: violação aparente da máxima de <b>quantidade</b>.',
+    },
+    {
+      id: 'se7',
+      t: 'mc',
+      q: '"Você pode fechar a porta?", dito a alguém ao lado da porta aberta, é tipicamente:',
+      o: ['um ato de fala indireto', 'um ato de fala direto', 'uma pergunta sobre capacidade física', 'um caso de dêixis temporal'],
+      a: 0,
+      e: 'A forma é de pergunta, mas a força ilocucionária é de pedido: ato de fala <b>indireto</b>.',
+    },
+    {
+      id: 'se8',
+      t: 'mc',
+      q: 'Na teoria de Austin, o efeito que um enunciado provoca no ouvinte (convencê-lo, assustá-lo) é o ato:',
+      o: ['perlocucionário', 'ilocucionário', 'locucionário', 'performativo'],
+      a: 0,
+      e: 'O ato <b>perlocucionário</b> é o efeito; o ilocucionário é a ação realizada ao dizer.',
+    },
+    {
+      id: 'se9',
+      t: 'mc',
+      q: 'Em "Amanhã eu passo aqui", que tipos de dêixis aparecem?',
+      o: ['Temporal, pessoal e espacial', 'Somente temporal', 'Somente pessoal e espacial', 'Nenhuma: a frase é totalmente literal'],
+      a: 0,
+      e: '<i>Amanhã</i> é dêitico temporal; <i>eu</i>, pessoal; <i>aqui</i>, espacial.',
+    },
+    {
+      id: 'se10',
+      t: 'vf',
+      q: 'O pressuposto se mantém mesmo quando a frase é negada.',
+      a: true,
+      e: '"Pedro parou de fumar" e "Pedro não parou de fumar" pressupõem igualmente que Pedro fumava.',
+    },
+    {
+      id: 'se11',
+      t: 'vf',
+      q: 'Em "Ela tem um coração de ouro", a palavra "ouro" está em sentido denotativo.',
+      a: false,
+      e: 'Trata-se de sentido figurado: <b>conotação</b>. Em sentido denotativo, ouro é o metal.',
+    },
+    {
+      id: 'se12',
+      t: 'vf',
+      q: '"Pé" (de pessoa, de mesa, de alface) é um caso de polissemia.',
+      a: true,
+      e: 'Os sentidos são relacionados (a ideia de base, suporte): <b>polissemia</b>, e não homonímia.',
+    },
+    {
+      id: 'se13',
+      t: 'fill',
+      q: 'Palavras como "eu", "aqui" e "hoje", cujo referente depende da situação de fala, são chamadas de ___.',
+      a: ['dêiticos', 'dêiticas'],
+      e: 'Os <b>dêiticos</b> apontam para elementos da situação de enunciação.',
+    },
+    {
+      id: 'se14',
+      t: 'fill',
+      q: 'A inferência que depende do contexto e que o falante pode negar ter sugerido chama-se ___.',
+      a: ['subentendido'],
+      e: 'O <b>subentendido</b> é responsabilidade do ouvinte; o pressuposto está marcado na frase.',
+    },
+    {
+      id: 'se15',
+      t: 'ordem',
+      q: 'Monte a frase na ordem correta.',
+      a: ['Atos', 'indiretos', 'dependem', 'do', 'contexto', 'de', 'fala.'],
+      e: 'Num <b>ato indireto</b>, é o contexto que revela a força ilocucionária: "Você pode passar o sal?" é um pedido à mesa.',
+    },
+  ],
+};
+
+export default modulo;

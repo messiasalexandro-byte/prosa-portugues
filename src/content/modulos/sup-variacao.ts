@@ -1,0 +1,146 @@
+import type { Modulo } from '../tipos';
+
+const modulo: Modulo = {
+  id: 'sup-variacao',
+  titulo: 'Variação linguística',
+  nivel: 'Superior',
+  icone: '🌎',
+  cor: '#C2410C',
+  resumo: 'Toda língua varia: no espaço, no tempo, entre grupos sociais e conforme a situação de uso.',
+  teoria: [
+    {
+      h: 'A língua é heterogênea',
+      p: 'Nenhuma língua viva é uniforme. A Sociolinguística mostra que a variação é <b>sistemática</b>: segue regras e se relaciona a fatores geográficos, sociais e situacionais. As principais dimensões são:<ul><li><b>diatópica</b> — regional;</li><li><b>diastrática</b> — social;</li><li><b>diafásica</b> — situacional ou estilística;</li><li><b>diacrônica</b> — histórica;</li><li><b>diamésica</b> — fala × escrita.</li></ul>',
+    },
+    {
+      h: 'Espaço e tempo',
+      p: '<b>Diatópica</b> (do grego <i>tópos</i>, lugar): diferenças entre regiões. Ex.: <i>mandioca</i>, <i>aipim</i> e <i>macaxeira</i> nomeiam a mesma raiz; o <i>tu</i> é usual em estados como Rio Grande do Sul, Pará e Maranhão, muitas vezes com o verbo na 3ª pessoa: <i>tu vai</i>.<br><b>Diacrônica</b> (de <i>chrónos</i>, tempo): mudança ao longo da história. <i>Vossa mercê</i> &gt; <i>vosmecê</i> &gt; <i>você</i>; e <i>a gente</i> passou a funcionar como pronome de 1ª pessoa do plural, ao lado de <i>nós</i>.',
+    },
+    {
+      h: 'Grupo social e situação',
+      p: '<b>Diastrática</b>: variação ligada a escolaridade, classe social, idade, profissão. Ex.: concordância como <i>nós vai</i> ou <i>os menino</i>; o <b>rotacismo</b> em <i>pranta</i>, <i>broco</i>. Jargões (de médicos, juristas) e gírias de grupos também se situam aqui.<br><b>Diafásica</b>: o mesmo falante ajusta o <b>registro</b> à situação — mais <b>formal</b> numa entrevista de emprego, mais <b>informal</b> com amigos.<br><b>Diamésica</b>: diferenças entre o meio falado e o escrito.',
+    },
+    {
+      h: 'Norma-padrão × norma culta',
+      p: '<ul><li><b>Norma-padrão</b>: modelo idealizado, prescrito pelas gramáticas normativas e dicionários; ninguém o fala espontaneamente.</li><li><b>Norma culta</b> (ou normas de prestígio): usos reais de falantes urbanos com alta escolaridade. Ex.: <i>me empresta a caneta</i> é comum na fala culta, embora a norma-padrão prescreva <i>empresta-me</i>.</li><li><b>Variedades populares</b>: usos de grupos com menor acesso à escolarização. Têm gramática própria e coerente — não são "língua errada".</li></ul>',
+    },
+    {
+      h: 'Preconceito linguístico',
+      p: 'Em <i>Preconceito linguístico: o que é, como se faz</i> (1999), <b>Marcos Bagno</b> critica mitos como "o brasileiro não sabe português" ou "só em Portugal se fala bem". Julgar alguém pela fala costuma ser uma forma de discriminação <b>social</b>.<br>O rotacismo, por exemplo, não é sinal de "burrice": ocorreu na história da língua — lat. <i>obligare</i> &gt; <i>obrigar</i>, <i>clavu</i> &gt; <i>cravo</i>.',
+    },
+    {
+      h: 'Adequação, não "certo e errado"',
+      p: 'Para a Linguística, a pergunta útil é: este uso é <b>adequado</b> à situação, ao interlocutor e ao gênero textual? Uma redação de vestibular pede a norma-padrão; uma conversa no bar, não. Usar linguagem rebuscada num bate-papo também é inadequado.<br>Dominar a norma-padrão é um <b>direito</b> do estudante — e ensiná-la não exige desvalorizar a variedade que ele traz de casa.',
+    },
+  ],
+  exercicios: [
+    {
+      id: 'sv1',
+      t: 'mc',
+      q: '"Mandioca", "aipim" e "macaxeira" designam a mesma raiz em diferentes partes do Brasil. Que tipo de variação é essa?',
+      o: ['Diatópica', 'Diacrônica', 'Diafásica', 'Diamésica'],
+      a: 0,
+      e: 'Variação ligada ao lugar (<i>tópos</i>) é <b>diatópica</b>, ou regional.',
+    },
+    {
+      id: 'sv2',
+      t: 'mc',
+      q: 'A mudança "vossa mercê" > "vosmecê" > "você" é exemplo de variação:',
+      o: ['diacrônica', 'diatópica', 'diastrática', 'diamésica'],
+      a: 0,
+      e: 'Mudança ao longo do tempo (<i>chrónos</i>) é <b>diacrônica</b>.',
+    },
+    {
+      id: 'sv3',
+      t: 'mc',
+      q: 'Um advogado escreve "data venia" numa petição e, em casa, diz "tô nem aí" ao filho. O que muda de uma situação para outra?',
+      o: ['O registro (variação diafásica)', 'A região (variação diatópica)', 'A época (variação diacrônica)', 'A classe social do falante (variação diastrática)'],
+      a: 0,
+      e: 'O mesmo falante ajusta o <b>registro</b> à situação: variação <b>diafásica</b> (estilística).',
+    },
+    {
+      id: 'sv4',
+      t: 'mc',
+      q: 'A troca de "l" por "r" em encontros consonantais, como em "pranta" e "broco", chama-se:',
+      o: ['rotacismo', 'palatalização', 'vocalização', 'apócope'],
+      a: 0,
+      e: '<b>Rotacismo</b>: o mesmo processo gerou, na história, <i>obrigar</i> (lat. <i>obligare</i>) e <i>cravo</i> (lat. <i>clavu</i>).',
+    },
+    {
+      id: 'sv5',
+      t: 'mc',
+      q: 'Qual definição corresponde à norma-padrão?',
+      o: ['Modelo idealizado, prescrito pelas gramáticas normativas', 'Fala espontânea dos moradores de uma região', 'Conjunto de gírias de um grupo jovem', 'Modo de falar de quem não frequentou a escola'],
+      a: 0,
+      e: 'A <b>norma-padrão</b> é um ideal codificado; a norma culta é o uso real de falantes escolarizados.',
+    },
+    {
+      id: 'sv6',
+      t: 'mc',
+      q: 'Qual autor brasileiro escreveu "Preconceito linguístico: o que é, como se faz"?',
+      o: ['Marcos Bagno', 'Evanildo Bechara', 'Mattoso Câmara Jr.', 'Celso Cunha'],
+      a: 0,
+      e: 'O livro de <b>Marcos Bagno</b> (1999) popularizou a crítica aos mitos sobre o "português correto".',
+    },
+    {
+      id: 'sv7',
+      t: 'mc',
+      q: 'Variação ligada a escolaridade, classe social e faixa etária é chamada de:',
+      o: ['diastrática', 'diatópica', 'diacrônica', 'diamésica'],
+      a: 0,
+      e: 'Do latim <i>stratum</i>, camada: variação entre <b>estratos sociais</b>.',
+    },
+    {
+      id: 'sv8',
+      t: 'mc',
+      q: 'Segundo a Sociolinguística, a melhor forma de avaliar um uso linguístico é perguntar se ele é:',
+      o: ['adequado à situação comunicativa', 'igual ao português de Portugal', 'o mais antigo da língua', 'o mais rebuscado possível'],
+      a: 0,
+      e: 'O critério é a <b>adequação</b> ao contexto, ao interlocutor e ao gênero, não um "certo" absoluto.',
+    },
+    {
+      id: 'sv9',
+      t: 'vf',
+      q: 'Variedades populares, como a que produz "nós vai", não têm regras gramaticais.',
+      a: false,
+      e: 'Toda variedade é regida por regras. Em <i>nós vai</i>, a pluralidade é marcada pelo pronome, e o verbo fica na forma não marcada.',
+    },
+    {
+      id: 'sv10',
+      t: 'vf',
+      q: 'No português brasileiro, "a gente" funciona como pronome de 1ª pessoa do plural, equivalente a "nós".',
+      a: true,
+      e: '<i>A gente</i> se gramaticalizou como pronome e hoje é muito frequente inclusive na fala culta.',
+    },
+    {
+      id: 'sv11',
+      t: 'vf',
+      q: 'Usar linguagem muito formal numa conversa descontraída entre amigos também pode ser inadequado.',
+      a: true,
+      e: 'Adequação vale nos dois sentidos: o registro deve combinar com a situação.',
+    },
+    {
+      id: 'sv12',
+      t: 'fill',
+      q: 'As diferenças entre a língua falada e a língua escrita constituem a variação ___.',
+      a: ['diamésica'],
+      e: 'Variação <b>diamésica</b>: ligada ao meio (fala ou escrita).',
+    },
+    {
+      id: 'sv13',
+      t: 'fill',
+      q: 'O vocabulário técnico próprio de uma profissão, como o dos médicos, chama-se ___.',
+      a: ['jargão', 'jargões'],
+      e: '<b>Jargão</b> é o léxico especializado de um grupo profissional; a gíria é típica de grupos sociais.',
+    },
+    {
+      id: 'sv14',
+      t: 'ordem',
+      q: 'Monte a frase na ordem correta.',
+      a: ['A', 'norma-padrão', 'é', 'um', 'modelo', 'idealizado', 'de', 'língua.'],
+      e: 'A <b>norma-padrão</b> é prescrita pela gramática normativa; a norma culta é o uso real de falantes escolarizados.',
+    },
+  ],
+};
+
+export default modulo;

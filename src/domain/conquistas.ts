@@ -19,6 +19,7 @@ export const CONQUISTAS: Conquista[] = [
   { id: 'crase', icone: 'à', nome: 'Domina a crase', desc: '80% ou mais em Crase', ok: (s) => melhor(s, 'crase') >= 80 },
   { id: 'porques', icone: '?', nome: 'Mestre dos porquês', desc: '100% em Os porquês', ok: (s) => melhor(s, 'porques') >= 100 },
   { id: 'basico', icone: '📘', nome: 'Básico completo', desc: 'Conclua o nível Básico', ok: (s) => MODULOS.filter((m) => m.nivel === 'Básico').every((m) => concluido(m, s)) },
+  { id: 'superior', icone: '🏛️', nome: 'Universitário', desc: 'Conclua o nível Superior', ok: (s) => MODULOS.filter((m) => m.nivel === 'Superior').every((m) => concluido(m, s)) },
   { id: 'todos', icone: '🎓', nome: 'Formado', desc: 'Conclua todos os módulos', ok: (s) => MODULOS.every((m) => concluido(m, s)) },
   { id: 'ditado', icone: '🎧', nome: 'Ouvido afiado', desc: '8/10 ou mais no ditado', ok: (s) => s.recordes.ditado >= 8 },
   { id: 'relampago', icone: '⏱️', nome: 'Relâmpago', desc: '15 acertos no desafio de 60 s', ok: (s) => s.recordes.relampago >= 15 },

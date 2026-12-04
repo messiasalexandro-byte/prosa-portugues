@@ -9,7 +9,7 @@ import { Sessao } from '../exercicio/Sessao';
 import { Cabecalho } from './Cabecalho';
 import { PrecisaChave } from './Chave';
 
-const NIVEIS = [{ v: 'Básico', r: 'Básico' }, { v: 'Intermediário', r: 'Intermediário' }, { v: 'Avançado', r: 'Avançado' }];
+const NIVEIS = [{ v: 'Básico', r: 'Básico' }, { v: 'Intermediário', r: 'Intermediário' }, { v: 'Avançado', r: 'Avançado' }, { v: 'Superior (faculdade)', r: 'Superior' }];
 
 function Gerador() {
   const [params] = useSearchParams();

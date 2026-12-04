@@ -10,7 +10,7 @@ import { efeitos } from '../../lib/efeitos';
 import { Barra, Botao, BotaoIcone, Card, Vazio, cx } from '../../design/ui';
 
 type Rapido = ExMultipla | ExVerdadeiroFalso;
-const BANCO: Rapido[] = MODULOS.flatMap((m) => m.exercicios.filter((e): e is Rapido => e.t === 'mc' || e.t === 'vf'));
+const BANCO: Rapido[] = MODULOS.filter((m) => m.nivel !== 'Superior').flatMap((m) => m.exercicios.filter((e): e is Rapido => e.t === 'mc' || e.t === 'vf'));
 const DURACAO = 60;
 
 export function Relampago() {

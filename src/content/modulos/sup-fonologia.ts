@@ -1,0 +1,158 @@
+import type { Modulo } from '../tipos';
+
+const modulo: Modulo = {
+  id: 'sup-fonologia',
+  titulo: 'Fonética e fonologia',
+  nivel: 'Superior',
+  icone: '🗣️',
+  cor: '#0E7490',
+  resumo: 'Sons da fala e sistema de fonemas: fone, fonema, alofone, sílabas, vogais e consoantes do português.',
+  teoria: [
+    {
+      h: 'Fonética × fonologia',
+      p: 'A <b>fonética</b> estuda os sons da fala em sua realização concreta: como são produzidos (articulatória), transmitidos (acústica) e percebidos (auditiva). A <b>fonologia</b> estuda como esses sons se organizam num sistema e quais deles <b>distinguem significados</b> numa língua.<br>Convenção: transcrição fonética entre colchetes — <b>[ˈtʃi.ɐ]</b> — e fonológica entre barras — <b>/ˈti.a/</b>.',
+    },
+    {
+      h: 'Fone, fonema e alofone',
+      p: '<ul><li><b>Fone</b>: qualquer som da fala efetivamente produzido.</li><li><b>Fonema</b>: unidade abstrata que distingue significados. Prova-se com <b>pares mínimos</b>: <i>pato</i> × <i>bato</i> mostram que /p/ e /b/ são fonemas distintos; <i>faca</i> × <i>vaca</i>, que /f/ e /v/ também são.</li><li><b>Alofone</b>: variante de um mesmo fonema que não muda o sentido. Em <i>tia</i>, [t] e [tʃ] são alofones de /t/: [ˈti.ɐ] ou [ˈtʃi.ɐ] é a mesma palavra.</li></ul>',
+    },
+    {
+      h: 'Letra não é fonema',
+      p: 'A letra pertence à escrita; o fonema, à língua falada.<ul><li><b>Dígrafo</b>: duas letras para um só som — <i>ch</i>uva, fi<i>lh</i>o, ni<i>nh</i>o, ca<i>rr</i>o, pa<i>ss</i>o, <i>qu</i>eijo, <i>gu</i>erra.</li><li><b>Letra sem som</b>: o <i>h</i> inicial de <i>hora</i> e <i>homem</i>.</li><li><b>Uma letra, vários sons</b>: o <i>x</i> soa [ʃ] em <i>xícara</i>, [z] em <i>exame</i>, [s] em <i>próximo</i> e [ks] em <i>táxi</i>.</li></ul>',
+    },
+    {
+      h: 'Vogais e semivogais',
+      p: 'A <b>vogal</b> é produzida sem obstrução à passagem do ar e é sempre o núcleo da sílaba. Em posição tônica, o português do Brasil tem 7 vogais orais: /a, ɛ, e, i, ɔ, o, u/ — compare <i>avó</i> [ɔ] e <i>avô</i> [o]. Há também vogais <b>nasais</b>, como em <i>lã</i>, <i>campo</i>, <i>fim</i>.<br>A <b>semivogal</b> ([j], [w]) acompanha a vogal na mesma sílaba sem ser núcleo: pa<b>i</b> [ˈpaj], cé<b>u</b> [ˈsɛw].',
+    },
+    {
+      h: 'Encontros vocálicos',
+      p: '<ul><li><b>Ditongo</b>: vogal + semivogal na mesma sílaba — <i>pai</i>, <i>céu</i>, <i>mãe</i>.</li><li><b>Tritongo</b>: semivogal + vogal + semivogal na mesma sílaba — <i>Pa-ra-guai</i>, <i>sa-guão</i>.</li><li><b>Hiato</b>: duas vogais em sílabas diferentes — <i>sa-ú-de</i>, <i>pa-ís</i>, <i>po-e-ta</i>.</li></ul>',
+    },
+    {
+      h: 'Consoantes: modo, ponto e sonoridade',
+      p: 'As consoantes envolvem obstrução da passagem do ar.<ul><li><b>Modo</b>: oclusivas /p, b, t, d, k, g/; fricativas /f, v, s, z, ʃ, ʒ/; nasais /m, n, ɲ/; laterais /l, ʎ/; tepe /ɾ/ (o <i>r</i> de <i>caro</i>).</li><li><b>Ponto</b>: bilabiais /p, b, m/; labiodentais /f, v/; alveolares (ou dentais) /t, d, s, z, n, l/; palatais /ɲ, ʎ/; velares /k, g/.</li><li><b>Sonoridade</b>: com vibração das pregas vocais são <b>sonoras</b> (/b, d, g, v, z, ʒ/); sem ela, <b>surdas</b> (/p, t, k, f, s, ʃ/).</li></ul>',
+    },
+    {
+      h: 'Sílaba, tonicidade e processos',
+      p: 'Toda sílaba tem uma vogal como núcleo. Pela posição da tônica, as palavras são <b>oxítonas</b> (ca<b>fé</b>), <b>paroxítonas</b> (<b>me</b>sa) ou <b>proparoxítonas</b> (<b>lâm</b>pada).<br>Processos comuns no PB:<ul><li><b>Palatalização</b>: /t/ e /d/ diante de [i] viram africadas — <i>tia</i> [ˈtʃi.ɐ], <i>dia</i> [ˈdʒi.ɐ].</li><li><b>Vocalização do /l/</b> em final de sílaba: <i>sal</i> [ˈsaw] — por isso <i>mal</i> e <i>mau</i> soam iguais.</li></ul>',
+    },
+  ],
+  exercicios: [
+    {
+      id: 'sf1',
+      t: 'mc',
+      q: 'Qual disciplina estuda quais sons distinguem significados no sistema de uma língua?',
+      o: ['Fonologia', 'Fonética acústica', 'Morfologia', 'Ortografia'],
+      a: 0,
+      e: 'A <b>fonologia</b> trata do sistema e da função distintiva dos sons; a fonética, de sua realização física.',
+    },
+    {
+      id: 'sf2',
+      t: 'mc',
+      q: 'O par "pato" × "bato" é um par mínimo. O que ele demonstra?',
+      o: ['Que /p/ e /b/ são fonemas distintos', 'Que [p] e [b] são alofones de um mesmo fonema', 'Que "p" e "b" formam um dígrafo', 'Que as duas palavras são homônimas'],
+      a: 0,
+      e: 'Se a troca de um único som muda o significado, os dois sons são <b>fonemas</b> diferentes.',
+    },
+    {
+      id: 'sf3',
+      t: 'mc',
+      q: 'Na fala carioca, "tia" soa [ˈtʃi.ɐ]; em outras regiões, [ˈti.ɐ]. [t] e [tʃ] são:',
+      o: ['alofones do fonema /t/', 'fonemas distintos', 'dígrafos', 'semivogais'],
+      a: 0,
+      e: 'As duas pronúncias não mudam o sentido da palavra: são <b>alofones</b> (variantes) de /t/.',
+    },
+    {
+      id: 'sf4',
+      t: 'mc',
+      q: 'Em qual palavra o "x" representa os sons [ks]?',
+      o: ['táxi', 'xícara', 'exame', 'próximo'],
+      a: 0,
+      e: 'Em <i>táxi</i>, x = [ks]. Em <i>xícara</i> é [ʃ], em <i>exame</i> é [z] e em <i>próximo</i> é [s].',
+    },
+    {
+      id: 'sf5',
+      t: 'mc',
+      q: 'Qual palavra tem um tritongo?',
+      o: ['saguão', 'saúde', 'pai', 'poeta'],
+      a: 0,
+      e: '<i>Sa-guão</i>: semivogal + vogal + semivogal na mesma sílaba. <i>Pai</i> tem ditongo; <i>saúde</i> e <i>poeta</i>, hiato.',
+    },
+    {
+      id: 'sf6',
+      t: 'mc',
+      q: 'Qual palavra apresenta hiato?',
+      o: ['país', 'mãe', 'céu', 'Paraguai'],
+      a: 0,
+      e: '<i>Pa-ís</i>: as vogais ficam em sílabas diferentes. <i>Mãe</i> e <i>céu</i> têm ditongo; <i>Paraguai</i>, tritongo.',
+    },
+    {
+      id: 'sf7',
+      t: 'mc',
+      q: 'Os fonemas /p/, /b/ e /m/ têm em comum o ponto de articulação:',
+      o: ['bilabial', 'velar', 'labiodental', 'alveolar'],
+      a: 0,
+      e: 'São produzidos com o contato dos dois lábios: <b>bilabiais</b>.',
+    },
+    {
+      id: 'sf8',
+      t: 'mc',
+      q: 'Qual par mínimo opõe uma consoante surda a uma sonora?',
+      o: ['faca × vaca', 'mala × bala', 'lua × rua', 'nata × mata'],
+      a: 0,
+      e: '/f/ (surda) e /v/ (sonora) diferem apenas na vibração das pregas vocais. Nos outros pares, as duas consoantes são sonoras.',
+    },
+    {
+      id: 'sf9',
+      t: 'mc',
+      q: 'Em "sal", pronunciado [ˈsaw] na maior parte do Brasil, ocorre:',
+      o: ['vocalização do /l/', 'palatalização', 'nasalização', 'formação de hiato'],
+      a: 0,
+      e: 'Em final de sílaba, o /l/ se realiza como a semivogal [w]: <b>vocalização</b>. Por isso <i>mal</i> e <i>mau</i> soam iguais.',
+    },
+    {
+      id: 'sf10',
+      t: 'vf',
+      q: 'A palavra "chuva" tem cinco letras e quatro fonemas.',
+      a: true,
+      e: '<i>ch</i> é um dígrafo: /ˈʃu.va/ tem quatro fonemas — /ʃ/, /u/, /v/, /a/.',
+    },
+    {
+      id: 'sf11',
+      t: 'vf',
+      q: 'Em "hora", a letra "h" representa um fonema.',
+      a: false,
+      e: 'O <i>h</i> inicial não tem som: é uma letra sem correspondente fonológico.',
+    },
+    {
+      id: 'sf12',
+      t: 'vf',
+      q: 'Em português, o núcleo de toda sílaba é uma vogal.',
+      a: true,
+      e: 'Consoantes e semivogais ocupam as margens; o núcleo silábico é sempre vogal.',
+    },
+    {
+      id: 'sf13',
+      t: 'fill',
+      q: 'A variante de um fonema que não altera o significado da palavra chama-se ___.',
+      a: ['alofone'],
+      e: '<b>Alofone</b>: realização diferente do mesmo fonema, como [t] e [tʃ] em <i>tia</i>.',
+    },
+    {
+      id: 'sf14',
+      t: 'fill',
+      q: 'Quanto à posição da sílaba tônica, a palavra "lâmpada" é ___.',
+      a: ['proparoxítona'],
+      e: 'A tônica é a antepenúltima sílaba: <b>lâm</b>-pa-da.',
+    },
+    {
+      id: 'sf15',
+      t: 'ordem',
+      q: 'Monte a frase na ordem correta.',
+      a: ['Pares', 'mínimos', 'revelam', 'os', 'fonemas', 'de', 'uma', 'língua.'],
+      e: 'A comutação em <b>pares mínimos</b> é o teste clássico para identificar fonemas.',
+    },
+  ],
+};
+
+export default modulo;

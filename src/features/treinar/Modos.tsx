@@ -34,14 +34,18 @@ export function Revisao() {
   return <Sessao titulo="Revisão" itens={itens} voltar="/treinar" xpPorAcerto={12} rotulo={rotuloModulo} />;
 }
 
+/** O nível Superior só entra nos treinos gerais depois que a pessoa começa algum módulo dele. */
+const doTreino = (s: { modulos: Record<string, unknown> }) => MODULOS.filter((m) => m.nivel !== 'Superior' || s.modulos[m.id]);
+
 export function Misturado() {
   const s = useProgresso();
-  const [itens] = useState(() => selecionarAdaptativo(MODULOS, (m) => maestria(m, s), 10));
+  const [itens] = useState(() => selecionarAdaptativo(doTreino(s), (m) => maestria(m, s), 10));
   return <Sessao titulo="Treino adaptativo" itens={itens} voltar="/treinar" rotulo={rotuloModulo} />;
 }
 
 export function Simulado() {
-  const [itens] = useState(() => selecionarSimulado(MODULOS, 20));
+  const s = useProgresso();
+  const [itens] = useState(() => selecionarSimulado(doTreino(s), 20));
   return (
     <Sessao titulo="Simulado" itens={itens} voltar="/treinar" rotulo={rotuloModulo}
       aoFim={({ pct }) => ({ recorde: { tipo: 'simulado', valor: pct } })}
